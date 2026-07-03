@@ -1,0 +1,12 @@
+{
+  "name": "society-maintenance-tracker-offline",
+  "version": "1.0.0",
+  "description": "Offline Society Maintenance Tracker - no external npm dependencies",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "reset": "node reset.js"
+  },
+  "license": "MIT"
+}

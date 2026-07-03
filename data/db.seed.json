@@ -1,0 +1,37 @@
+{
+  "settings": {
+    "overdueDays": 7
+  },
+  "users": [
+    {
+      "id": "admin-1",
+      "name": "Satakshi",
+      "email": "satakshisaxena105@gmail.com",
+      "password": "cfea3a8936df584208e5beec9ee91117e2c2b830f3a5a15dee1132588e2855ee",
+      "role": "admin",
+      "flat": "Office",
+      "createdAt": "2026-07-03T00:00:00.000Z"
+    },
+    {
+      "id": "resident-1",
+      "name": "Ram",
+      "email": "ram1234@gmail.com",
+      "password": "13f4153335183d5e8199df2f1aadf81a9944fce7804abcd5d4bc39ab398b060b",
+      "role": "resident",
+      "flat": "A-101",
+      "createdAt": "2026-07-03T00:00:00.000Z"
+    }
+  ],
+  "sessions": [],
+  "complaints": [],
+  "notices": [
+    {
+      "id": "notice-1",
+      "title": "Welcome to the Society Portal",
+      "content": "Residents can raise and track maintenance complaints here.",
+      "important": true,
+      "createdAt": "2026-07-03T00:00:00.000Z",
+      "author": "Society Admin"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Society Maintenance Tracker</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><h1>Society Maintenance Tracker</h1><div id="who"></div></header>
+<main>
+<section id="auth" class="card"><h2>Login</h2><input id="email" placeholder="Email" value="ram1234@gmail.com"><input id="password" type="password" value="ram@234" placeholder="Password"><button onclick="login()">Login</button>
+<p>Resident: ram1234@gmail.com / psit@2027<br>Admin: satakshisaxena105@gmail.com / psit@2027</p><hr>
+<h3>New Resident Registration</h3><input id="rn" placeholder="Name"><input id="re" placeholder="Email"><input id="rf" placeholder="Flat e.g. B-204"><input id="rp" type="password" placeholder="Password"><button onclick="register()">Register</button><p id="authmsg"></p></section>
+<section id="app" class="hidden">
+<nav><button onclick="showTab('complaints')">Complaints</button><button onclick="showTab('notices')">Notice Board</button><button id="dashBtn" onclick="showTab('dashboard')">Dashboard</button><button onclick="logout()">Logout</button></nav>
+<div id="complaints" class="tab">
+<div id="newComplaint" class="card"><h2>Raise Complaint</h2><select id="category"><option>Plumbing</option><option>Electrical</option><option>Lift</option><option>Cleaning</option><option>Security</option><option>Other</option></select><textarea id="description" placeholder="Describe the issue"></textarea><input id="photo" type="file" accept="image/*"><button onclick="createComplaint()">Submit Complaint</button></div>
+<div class="card"><h2>Complaints</h2><div id="complaintList"></div></div></div>
+<div id="notices" class="tab hidden"><div id="noticeForm" class="card"><h2>Post Notice</h2><input id="ntitle" placeholder="Title"><textarea id="ncontent" placeholder="Notice content"></textarea><label><input id="nimportant" type="checkbox"> Important / Pin to top</label><button onclick="postNotice()">Post</button></div><div class="card"><h2>Notice Board</h2><div id="noticeList"></div></div></div>
+<div id="dashboard" class="tab hidden"><div class="card"><h2>Admin Dashboard</h2><div id="stats" class="stats"></div></div></div>
+</section></main><script src="/app.js"></script></body></html>

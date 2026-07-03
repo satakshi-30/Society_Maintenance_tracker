@@ -1,0 +1,1 @@
+const fs=require('fs');const path=require('path');const src=path.join(__dirname,'data','db.seed.json');const dst=path.join(__dirname,'data','db.json');fs.copyFileSync(src,dst);console.log('Database reset complete.');
